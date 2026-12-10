@@ -21,3 +21,40 @@
 
 ---
 
+## 🛠️ 本地开发与调试
+
+### 1. 安装依赖
+```bash
+# 根目录
+npm install
+
+# 前端与后端
+cd frontend && npm install
+cd ../backend && npm install
+```
+
+### 2. 启动开发服务
+```bash
+# 启动后端 API（端口 6921）
+npm run dev:backend
+
+# 启动前端开发服务器（端口 5173，支持 HMR 热更新）
+npm run dev:frontend
+```
+
+---
+
+## 📦 打包与发布为 FPK
+
+只需执行一条命令即可自动完成前端构建、后端编译、资源同步与 `fnpack` 打包：
+
+```bash
+npm run package
+```
+
+打包完成后将在项目根目录生成 `anniversary-reminder.fpk` 文件。
+
+---
+
+## 📄 开源许可
+[MIT License](LICENSE)
